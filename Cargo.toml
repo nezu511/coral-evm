@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "day02",
+]
+
+
+[workspace.dependencies]
+alloy-primitives = "1.5.7"
